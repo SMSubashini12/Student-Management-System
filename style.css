@@ -22,15 +22,6 @@ p {
   margin-bottom: 20px;
 }
 
-button {
-  background-color: #2563eb;
-  color: white;
-  padding: 12px 25px;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-}
-
 button:hover {
   background-color: #1e40af;
 }
